@@ -52,3 +52,8 @@ The site uses the supplied resume's name, email, phone, education, skills, proje
 ## Important
 
 Review all details before publishing publicly. The phone number and email from the resume are displayed on the contact section.
+
+
+## Netlify build fix
+
+The Netlify build log reported `sh: 1: vite: Permission denied` when running the Vite executable shim. The npm scripts now invoke Vite's JavaScript entry point directly with Node (`node ./node_modules/vite/bin/vite.js`), avoiding the non-executable `.bin/vite` shim. `netlify.toml` also records the build and publish settings.
