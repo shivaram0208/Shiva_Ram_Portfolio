@@ -1,3 +1,4 @@
+import React from 'react';
 import { GraduationCap, MapPin, CalendarDays, BookOpen } from 'lucide-react';
 import { profile } from '../data';
 

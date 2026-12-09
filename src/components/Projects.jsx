@@ -1,3 +1,4 @@
+import React from 'react';
 import { ArrowUpRight, Database, Satellite, Cpu } from 'lucide-react';
 import { projects } from '../data';
 

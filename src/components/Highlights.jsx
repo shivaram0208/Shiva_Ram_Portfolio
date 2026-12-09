@@ -1,3 +1,4 @@
+import React from 'react';
 import { Award, Trophy, Medal, ExternalLink, Code2 } from 'lucide-react';
 import { achievements, certifications, codingProfiles } from '../data';
 

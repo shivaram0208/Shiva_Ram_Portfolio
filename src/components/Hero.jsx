@@ -1,3 +1,4 @@
+import React from 'react';
 import { ArrowDown, ArrowUpRight, Github, Linkedin, Mail, Download, Code2, Sparkles } from 'lucide-react';
 import { profile } from '../data';
 

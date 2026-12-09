@@ -1,3 +1,4 @@
+import React from 'react';
 import { Mail, Phone, ArrowUpRight, Download } from 'lucide-react';
 import { profile } from '../data';
 
